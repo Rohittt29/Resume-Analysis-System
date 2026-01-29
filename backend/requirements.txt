@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+spacy
+pydantic
+pdfminer.six
+python-docx
+scikit-learn
+pandas
+numpy
+python-jose[cryptography]
+passlib[bcrypt]
+transformers
+torch
+fastapi-mail
+python-dotenv
